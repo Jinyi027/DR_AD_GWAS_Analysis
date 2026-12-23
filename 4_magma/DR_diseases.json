@@ -1,0 +1,716 @@
+{
+ "name": "DR",
+ "color": "transparent",
+ "children": [
+  {
+   "name": "AOA",
+   "color": "transparent",
+   "children": [
+  {
+   "name": "1p34.3",
+   "color": "transparent",
+   "children": [
+    {"name": "MACF1", "color": "transparent", "value": 3534},
+    {"name": "PABPC4", "color": "transparent", "value": 5731}
+   ]
+  },
+  {
+   "name": "1p31.1",
+   "color": "transparent"
+  },
+  {
+   "name": "2p21",
+   "color": "transparent",
+   "children": [
+    {"name": "ZFP36L2", "color": "blue", "value": 7074},
+    {"name": "THADA", "color": "blue", "value": 3416}
+   ]
+  },
+  {
+   "name": "2q22.3",
+   "color": "transparent"
+  },
+  {
+   "name": "4p12",
+   "color": "transparent"
+  },
+  {
+   "name": "6p24.3",
+   "color": "transparent",
+   "children": [
+    {"name": "SSR1", "color": "transparent", "value": 7074},
+    {"name": "RREB1", "color": "transparent", "value": 3416}
+   ]
+  },
+  {
+   "name": "6p22.3",
+   "color": "transparent",
+   "children": [
+    {"name": "CDKAL1", "color": "transparent", "value": 7074}
+   ]
+  },
+  {
+   "name": "7p15.1",
+   "color": "transparent",
+   "children": [
+    {"name": "JAZF1", "color": "transparent", "value": 7074}
+   ]
+  },
+  {
+   "name": "9p24.1",
+   "color": "transparent"
+  },
+  {
+   "name": "10q22.3",
+   "color": "transparent",
+   "children": [
+    {"name": "ZMIZ1", "color": "blue", "value": 7074}
+   ]
+  },
+  {
+   "name": "10q23.33",
+   "color": "transparent",
+   "children": [
+    {"name": "IDE", "color": "transparent", "value": 7074},
+    {"name": "KIF11", "color": "transparent", "value": 3416}
+   ]
+  },
+  {
+   "name": "11q13.1",
+   "color": "transparent",
+   "children": [
+    {"name": "LTBP3", "color": "blue", "value": 7074},
+    {"name": "SCYL1", "color": "blue", "value": 3416}
+   ]
+  },
+  {
+   "name": "12q14.3",
+   "color": "transparent",
+   "children": [
+    {"name": "HMGA2", "color": "transparent", "value": 7074}
+   ]
+  },
+  {
+   "name": "12q15-q21.1",
+   "color": "orange",
+   "children": [
+    {"name": "CTD-2021H9.3", "color": "blue", "value": 7074}
+   ]
+  },
+  {
+   "name": "15q26.1",
+   "color": "transparent",
+   "children": [
+    {"name": "C15orf38", "color": "blue", "value": 7074},
+    {"name": "C15orf38-AP3S2", "color": "transparent", "value": 3416}
+   ]
+  },
+  {
+   "name": "16p13.13",
+   "color": "transparent",
+   "children": [
+    {"name": "CLEC16A", "color": "transparent", "value": 7074}
+   ]
+  },
+  {
+   "name": "17q21.32",
+   "color": "transparent",
+   "children": [
+    {"name": "IGF2BP1", "color": "blue", "value": 7074},
+    {"name": "GIP", "color": "blue", "value": 3416}
+   ]
+  }
+   ]
+  },
+    {
+   "name": "GD",
+   "color": "transparent",
+   "children": [
+  {
+   "name": "1p13.2",
+   "color": "orange",
+   "children": [
+    {"name": "PTPN22", "color": "transparent", "value": 3534},
+    {"name": "RSBN1", "color": "transparent", "value": 3534}
+   ]
+  },
+  {
+   "name": "2p21",
+   "color": "transparent",
+   "children": [
+    {"name": "THADA", "color": "blue", "value": 3534},
+    {"name": "ZFP36L2", "color": "transparent", "value": 3534}
+   ]
+  },
+    {
+   "name": "2q33.2",
+   "color": "transparent"
+  },
+  {
+   "name": "6p22.3",
+   "color": "orange",
+   "children": [
+    {"name": "CDKAL1", "color": "transparent", "value": 3534}
+   ]
+  },
+  {
+   "name": "7p15.1",
+   "color": "orange",
+   "children": [
+    {"name": "JAZF1", "color": "blue", "value": 3416}
+   ]
+  },
+  {
+   "name": "7q36.3",
+   "color": "transparent",
+   "children": [
+    {"name": "UBE3C", "color": "transparent", "value": 7074}
+   ]
+  },
+  {
+   "name": "8q24.3",
+   "color": "orange",
+   "children": [
+    {"name": "SLC45A4", "color": "transparent", "value": 3416},
+    {"name": "DENND3", "color": "transparent", "value": 3416}
+   ]
+  },
+  {
+   "name": "10q22.3",
+   "color": "transparent",
+   "children": [
+    {"name": "ZMIZ1", "color": "blue", "value": 7074}
+   ]
+  },
+  {
+   "name": "10q23.33",
+   "color": "transparent",
+   "children": [
+    {"name": "IDE", "color": "transparent", "value": 3416},
+    {"name": "KIF11", "color": "transparent", "value": 5731}
+   ]
+  },
+    {
+   "name": "10q25.2",
+   "color": "transparent",
+   "children": [
+    {"name": "TCF7L2", "color": "blue", "value": 3416}
+   ]
+  },
+    {
+   "name": "11p15.1",
+   "color": "orange",
+   "children": [
+    {"name": "KCNJ11", "color": "blue", "value": 3416},
+    {"name": "NCR3LG1", "color": "blue", "value": 5731}
+   ]
+  },
+    {
+   "name": "12q24.11",
+   "color": "orange",
+   "children": [
+    {"name": "CUX2", "color": "transparent", "value": 3416}
+   ]
+  },
+    {
+   "name": "15q14",
+   "color": "transparent",
+   "children": [
+    {"name": "RASGRP1", "color": "transparent", "value": 3416}
+   ]
+  },
+    {
+   "name": "17p13.2",
+   "color": "orange",
+   "children": [
+    {"name": "ZZEF1", "color": "transparent", "value": 3416},
+    {"name": "CYB5D2", "color": "transparent", "value": 5731}
+   ]
+  }
+   ]
+  },
+    {
+   "name": "HT",
+   "color": "transparent",
+   "children": [
+  {
+   "name": "1q32.3",
+   "color": "transparent",
+   "children": [
+    {"name": "PROX1", "color": "transparent", "value": 3534}
+   ]
+  },
+  {
+   "name": "2q33.2",
+   "color": "transparent",
+   "children": [
+    {"name": "CTLA4", "color": "transparent", "value": 3534}
+   ]
+  },
+  {
+   "name": "4p16.1",
+   "color": "transparent",
+   "children": [
+    {"name": "WFS1", "color": "transparent", "value": 3416},
+    {"name": "PPP2R2C", "color": "transparent", "value": 3416}
+   ]
+  },
+  {
+   "name": "6p21.1",
+   "color": "orange"
+  },
+  {
+   "name": "11q13.1",
+   "color": "transparent",
+   "children": [
+    {"name": "LTBP3", "color": "blue", "value": 7074},
+    {"name": "SCYL1", "color": "blue", "value": 7074}
+   ]
+  },
+  {
+   "name": "12q24.12-24.13",
+   "color": "transparent",
+   "children": [
+    {"name": "RPL6", "color": "transparent", "value": 3416},
+    {"name": "MAPKAPK5", "color": "transparent", "value": 3416}
+   ]
+  },
+  {
+   "name": "15q24.3",
+   "color": "orange"
+  },
+  {
+   "name": "15q26.1",
+   "color": "orange",
+   "children": [
+    {"name": "VPS33B", "color": "blue", "value": 7074},
+    {"name": "PRC1", "color": "transparent", "value": 7074}
+   ]
+  },
+  {
+   "name": "16q12.2",
+   "color": "orange",
+   "children": [
+    {"name": "FTO", "color": "transparent", "value": 3416}
+   ]
+  },
+  {
+   "name": "22q12.2",
+   "color": "transparent",
+   "children": [
+    {"name": "MTMR3", "color": "transparent", "value": 3416},
+    {"name": "HORMAD2", "color": "transparent", "value": 3416}
+   ]
+  }
+   ]
+  },
+  {
+   "name": "MCTD",
+   "color": "transparent",
+   "children": [
+  {
+   "name": "2q24.3",
+   "color": "transparent",
+   "children": [
+    {"name": "COBLL1", "color": "transparent", "value": 3534}
+   ]
+  },
+  {
+   "name": "2q35",
+   "color": "orange",
+   "children": [
+    {"name": "DIRC3", "color": "transparent", "value": 3534}
+   ]
+  },
+  {
+   "name": "2q36.3",
+   "color": "transparent"
+  },
+  {
+   "name": "11q13.1",
+   "color": "transparent",
+   "children": [
+    {"name": "LTBP3", "color": "blue", "value": 3416},
+    {"name": "SCYL1", "color": "blue", "value": 3416}
+   ]
+  },
+  {
+   "name": "12p13.32",
+   "color": "transparent",
+   "children": [
+    {"name": "CCND2", "color": "transparent", "value": 7074}
+   ]
+  },
+  {
+   "name": "12q14.3",
+   "color": "transparent",
+   "children": [
+    {"name": "HMGA2", "color": "blue", "value": 3416}
+   ]
+  },
+  {
+   "name": "16q12.2",
+   "color": "transparent",
+   "children": [
+    {"name": "FTO", "color": "blue", "value": 7074}
+   ]
+  },
+  {
+   "name": "16q22.1",
+   "color": "orange",
+   "children": [
+    {"name": "WWP2", "color": "blue", "value": 3416},
+    {"name": "NFAT5", "color": "transparent", "value": 5731}
+   ]
+  }
+   ]
+  },
+  {
+   "name": "MS",
+   "color": "transparent",
+   "children": [
+  {
+   "name": "1p34.3",
+   "color": "orange",
+   "children": [
+    {"name": "MACF1", "color": "blue", "value": 3534},
+    {"name": "PABPC4", "color": "blue", "value": 5731}
+   ]
+  },
+  {
+   "name": "2p16.1",
+   "color": "transparent"
+  },
+  {
+   "name": "3p25.2",
+   "color": "transparent",
+   "children": [
+    {"name": "PPARG", "color": "transparent", "value": 3416}
+   ]
+  },
+  {
+   "name": "4q35.1",
+   "color": "orange",
+   "children": [
+    {"name": "ACSL1", "color": "blue", "value": 3416}
+   ]
+  },
+  {
+   "name": "7p15.1",
+   "color": "orange",
+   "children": [
+    {"name": "JAZF1", "color": "blue", "value": 7074}
+   ]
+  },
+  {
+   "name": "10q22.3",
+   "color": "orange",
+   "children": [
+    {"name": "ZMIZ1", "color": "blue", "value": 3416}
+   ]
+  },
+  {
+   "name": "10q23.33",
+   "color": "transparent",
+   "children": [
+    {"name": "IDE", "color": "blue", "value": 7074},
+    {"name": "KIF11", "color": "transparent", "value": 3416}
+   ]
+  },
+  {
+   "name": "12p13.31",
+   "color": "transparent",
+   "children": [
+    {"name": "TNFRSF1A", "color": "blue", "value": 7074}
+   ]
+  },
+  {
+   "name": "16p13.13",
+   "color": "transparent",
+   "children": [
+    {"name": "CLEC16A", "color": "blue", "value": 3416}
+   ]
+  }
+   ]
+  },
+  {
+   "name": "PSO",
+   "color": "transparent",
+   "children": [
+  {
+   "name": "5q33.3",
+   "color": "transparent",
+   "children": [
+    {"name": "RNF145", "color": "blue", "value": 3534},
+    {"name": "UBLCP1", "color": "transparent", "value": 5731}
+   ]
+  },
+  {
+   "name": "10q22.3",
+   "color": "transparent",
+   "children": [
+    {"name": "ZMIZ1", "color": "blue", "value": 3534}
+   ]
+  },
+  {
+   "name": "10q23.33",
+   "color": "transparent",
+   "children": [
+    {"name": "IDE", "color": "transparent", "value": 7074},
+    {"name": "KIF11", "color": "transparent", "value": 3416}
+   ]
+  },
+  {
+   "name": "11q13.1",
+   "color": "orange",
+   "children": [
+    {"name": "FOSL1", "color": "blue", "value": 3416},
+    {"name": "CTSW", "color": "blue", "value": 3416}
+   ]
+  },
+  {
+   "name": "14q13.2",
+   "color": "transparent"
+  }
+   ]
+  },
+  {
+   "name": "RA",
+   "color": "transparent",
+   "children": [
+    {
+     "name": "1p13.2",
+     "color": "transparent",
+     "children": [
+      {
+       "name": "MAGI3",
+       "color": "transparent"
+      }
+     ]
+    },
+    {
+     "name": "2q13",
+     "color": "orange",
+     "children": [
+      {
+       "name": "BCL2L11",
+       "color": "transparent"
+      },
+      {
+       "name": "ACOXL",
+       "color": "transparent"
+      }
+     ]
+    },
+    {
+     "name": "2q33.2",
+     "color": "transparent",
+     "children": [
+      {
+       "name": "CTLA4",
+       "color": "transparent"
+      }
+     ]
+    },
+    {
+     "name": "5q21.1",
+     "color": "transparent",
+     "children": [
+      {
+       "name": "PPIP5K2",
+       "color": "transparent"
+      },
+      {
+       "name": "GIN1",
+       "color": "transparent"
+      }
+     ]
+    },
+    {
+     "name": "7p15.1",
+     "color": "transparent",
+     "children": [
+      {"name": "JAZF1", "color": "transparent", "value": 7074}
+     ]
+    },
+    {
+     "name": "8q24.11",
+     "color": "transparent"
+    },
+    {
+     "name": "8q24.21",
+     "color": "transparent"
+    },
+    {
+     "name": "10q25.2",
+     "color": "transparent",
+     "children": [
+      {
+       "name": "TCF7L2",
+       "color": "blue"
+      }
+     ]
+    },
+    {
+     "name": "12p11.22",
+     "color": "transparent",
+     "children": [
+      {
+       "name": "MANSC4",
+       "color": "blue"
+      },
+      {
+       "name": "KLHL42",
+       "color": "transparent"
+      }
+     ]
+    },
+    {
+     "name": "12q24.12",
+     "color": "transparent",
+     "children": [
+      {
+       "name": "ATXN2",
+       "color": "blue"
+      },
+      {
+       "name": "SH2B3",
+       "color": "blue"
+      }
+     ]
+    },
+    {
+     "name": "19p13.2",
+     "color": "transparent",
+     "children": [
+      {
+       "name": "PDE4A",
+       "color": "transparent"
+      },
+      {
+       "name": "KEAP1",
+       "color": "transparent"
+      }
+     ]
+    },
+    {
+     "name": "22q13.31",
+     "color": "transparent",
+     "children": [
+      {
+       "name": "PNPLA3",
+       "color": "transparent"
+      },
+      {
+       "name": "SAMM50",
+       "color": "transparent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "UC",
+   "color": "transparent",
+   "children": [
+  {
+   "name": "1q32.1",
+   "color": "transparent",
+   "children": [
+    {"name": "IL10", "color": "transparent", "value": 3534}
+   ]
+  },
+  {
+   "name": "2p23.3-23.2",
+   "color": "transparent",
+   "children": [
+    {"name": "GCKR", "color": "blue", "value": 3534},
+    {"name": "C2orf16", "color": "blue", "value": 5731}
+   ]
+  },
+  {
+   "name": "2p21",
+   "color": "transparent",
+   "children": [
+    {"name": "THADA", "color": "blue", "value": 5433},
+    {"name": "ZFP36L2", "color": "blue", "value": 5731}
+   ]
+  },
+  {
+   "name": "2p16.1",
+   "color": "transparent"
+  },
+  {
+   "name": "2q36.3",
+   "color": "transparent"
+  },
+  {
+   "name": "3p24.2",
+   "color": "orange",
+   "children": [
+    {"name": "THRB", "color": "transparent", "value": 7074}
+   ]
+  },
+  {
+   "name": "6p22.3",
+   "color": "transparent",
+   "children": [
+    {"name": "CDKAL1", "color": "transparent", "value": 5435}
+   ]
+  },
+  {
+   "name": "7q31.1",
+   "color": "transparent",
+   "children": [
+    {"name": "DLD", "color": "transparent", "value": 7074},
+    {"name": "LAMB1", "color": "transparent", "value": 3416}
+   ]
+  },
+  {
+   "name": "9p21.3",
+   "color": "transparent"
+  },
+  {
+   "name": "9q34.3",
+   "color": "transparent",
+   "children": [
+    {"name": "CARD9", "color": "blue", "value": 3416},
+    {"name": "DNLZ", "color": "blue", "value": 3416}
+   ]
+  },
+  {
+   "name": "10q23.33",
+   "color": "transparent",
+   "children": [
+    {"name": "IDE", "color": "transparent", "value": 3416},
+    {"name": "KIF11", "color": "transparent", "value": 3416}
+   ]
+  },
+  {
+   "name": "11p15.1",
+   "color": "transparent",
+   "children": [
+    {"name": "NCR3LG1", "color": "blue", "value": 3416},
+    {"name": "NUCB2", "color": "blue", "value": 3416}
+   ]
+  },
+  {
+   "name": "15q26.1",
+   "color": "transparent",
+   "children": [
+    {"name": "C15orf38", "color": "blue", "value": 3416},
+    {"name": "AP3S2", "color": "transparent", "value": 3416}
+   ]
+  },
+  {
+   "name": "22q13.33",
+   "color": "transparent",
+   "children": [
+    {"name": "IL17REL", "color": "blue", "value": 3416},
+    {"name": "PIM3", "color": "transparent", "value": 3416}
+   ]
+  }
+   ]
+  }
+ ]
+}
